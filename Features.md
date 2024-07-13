@@ -1,18 +1,18 @@
-- Account
+# Account
     - Profile
     - Consumer
     - Provider
-- Goods
+# Goods
     - Reviews
     - Products
     - Services
-- Regions
+# Regions
     -City
         -Counties
-- Messages
+# Messages
     - Chat
     - Link email but in platform
-- Search
+# Search
     - By goods type
     - By provider
     - By Region
